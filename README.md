@@ -4,7 +4,8 @@ This repository contains **MVP 1.0**, focusing on **Application Inventory Manage
 --
 
 ## 1. Business Problem
-Modern software enterprises maintain dozens or hundreds of internal services, APIs, customer portals, and background jobs. Without a centralized inventory:
+Modern software enterprises maintain dozens or hundreds of internal services, APIs, customer portals, and background jobs. Without a centralized inventory:o
+
 - Engineering leaders lose visibility into which technology stacks are running in production.
 - Teams struggle to track decommissioned vs. active services.
 - Audit trails for when systems were introduced or modified become fragmented across spreadsheets.
